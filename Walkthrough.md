@@ -16,8 +16,9 @@
       Creator = "Me"
     }
     ```
+2. Run `eval $(ssh-agent)`
 
-2. Run `terraform init`:
+3. Run `terraform init`:
 
     ```
     bucket: nulterra-state-sandbox
@@ -25,7 +26,7 @@
     region: us-east-1
     ```
 
-3. `terraform plan` and/or `terraform apply`
+4. `terraform plan` and/or `terraform apply`
 
 ## Bring up donut:
 
