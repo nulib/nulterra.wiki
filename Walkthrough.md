@@ -4,7 +4,8 @@
 
 ## Bring up stack:
 
-1. Create terraform.tfvars
+1. `cd stack`
+2. Create terraform.tfvars
 
     ```
     stack_name = "mystack"
@@ -16,9 +17,9 @@
       Creator = "Me"
     }
     ```
-2. Run `eval $(ssh-agent)`
+3. Run `eval $(ssh-agent)`
 
-3. Run `terraform init`:
+4. Run `terraform init`:
 
     ```
     bucket: nulterra-state-sandbox
@@ -26,7 +27,7 @@
     region: us-east-1
     ```
 
-4. `terraform plan` and/or `terraform apply`
+5. `terraform plan` and/or `terraform apply`
 
 ## Bring up donut:
 
