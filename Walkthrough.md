@@ -1,8 +1,8 @@
-## Update code:
+## Update Code
 
 1. `git pull origin master`
 
-## Bring up stack:
+## Bring Up Stack
 
 1. `cd stack`
 2. Create terraform.tfvars
@@ -29,7 +29,7 @@
 
 5. `terraform plan` and/or `terraform apply`
 
-## Bring up donut:
+## Bring Up [DONUT](https://github.com/nulib/donut)
 
 1. `cd applications/donut`
 
