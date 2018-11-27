@@ -1,6 +1,7 @@
 Welcome to the nulterra wiki!
-Talked about the needs for this.
 
+- [Terraforming NUL (nulterra README)](https://github.com/nulib/nulterra)
+- [Walkthrough (Initial Terraform Configuration)](https://github.com/nulib/nulterra/wiki/Walkthrough)
 - Top level overview of the TR environment 
 - How changes are made in terraform code.
 - pull request process / approval
@@ -10,3 +11,6 @@ Talked about the needs for this.
  - Add URL's for Testing Scripts / Smoke Tests
 - Sandbox: Each person can play in a different region (document that region - who is where)
 - Unit testing in Terraform.
+
+OLDER DOCS:
+[Migrating between a CloudFormation stack and a Terraform stack](https://github.com/nulib/nulterra/wiki/Migrating-between-a-CloudFormation-stack-and-a-Terraform-stack)
