@@ -1,6 +1,6 @@
-### If you're *supposed* to have access to this repository's wiki, then
-# Welcome to the nulterra wiki!
-### Otherwise, kindly take a long walk off a short pier, or disapparate, or something...
+*** If you're *supposed* to have access to this repository's wiki, then
+* Welcome to the nulterra wiki!
+*** Otherwise, kindly take a long walk off a short pier, or disapparate, or something...
 
 - [Terraforming NUL (nulterra README)](https://github.com/nulib/nulterra)
 - [Walkthrough (Initial Terraform Configuration)](https://github.com/nulib/nulterra/wiki/Walkthrough)
