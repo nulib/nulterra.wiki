@@ -5,3 +5,5 @@ Contents of the nulterra repository:
 * **stack/** (Terraform Code for the base stack common to AVR, Donut and Arch, eg. bastion host, pe, rds, etc.)   
 * **applications/** (Terraform Code for each of the following applications: AVR, Donut, and Arch)
 * **modules/** (Portions of our Terraform Code that has been written as modules)
+
+*  ** add exemplary sample module 
