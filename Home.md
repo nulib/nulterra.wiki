@@ -1,10 +1,10 @@
-*** If you're *supposed* to have access to this repository's wiki, then
-* Welcome to the nulterra wiki!
-*** Otherwise, kindly take a long walk off a short pier, or disapparate, or something...
-- [[https://github.com/nulib/nulterra][Terraforming NUL (nulterra README)]]
-- [[https://github.com/nulib/nulterra/wiki/Walkthrough][Walkthrough (Initial Terraform Configuration)]]
-- [[https://github.com/nulib/nulterra/wiki/Top-level-overview-of-the-TF-environment][Top level overview of the TF environment]] 
-- Changes in terraform are done using GIT mostly following [[https://github.com/nulib/repodev_planning_and_docs/wiki/Git-Practices][Git-Practices]]
+### If you're _supposed_ to have access to this repository's wiki, then
+# Welcome to the nulterra wiki!
+### Otherwise, kindly take a long walk off a short pier, or disapparate, or something...
+- [Terraforming NUL (nulterra README)](https://github.com/nulib/nulterra)
+- [Walkthrough (Initial Terraform Configuration)](https://github.com/nulib/nulterra/wiki/Walkthrough)
+- [Top level overview of the TF environment](https://github.com/nulib/nulterra/wiki/Top-level-overview-of-the-TF-environment)
+- Changes in terraform are done using GIT mostly following [Git-Practices](https://github.com/nulib/repodev_planning_and_docs/wiki/Git-Practices)
 - as a general rule there should be three environments:
   - stack-p (master)
   - stack-s (staging)
