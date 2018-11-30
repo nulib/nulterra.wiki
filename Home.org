@@ -4,26 +4,22 @@
 - [[https://github.com/nulib/nulterra][Terraforming NUL (nulterra README)]]
 - [[https://github.com/nulib/nulterra/wiki/Walkthrough][Walkthrough (Initial Terraform Configuration)]]
 - [[https://github.com/nulib/nulterra/wiki/Top-level-overview-of-the-TF-environment][Top level overview of the TF environment]] 
-- Changes in terraform are done using GIT 
-- as a general rule there should be three environments
--- name environmets after stacks
---- stack-s (staging)
---- stack-p (master)
-
-new features should be branched off of staging, develeper makes changes and tests in sandbox, if necissary, submits a PR, a reviwer reviews and merges into staging.  In staging there is QA with other devs and other users, if successfuly someone makes a PR and then those changes, once approved, are merged in into master.  After each stage, a 'terraform apply' is eqecuted in the corresponding environment.  And stakeholders sign off.
-
-
-
-[[https://github.com/nulib/repodev_planning_and_docs/wiki/Git-Practices][Git Best Practices]]
-all feature branches should be branched from stack-p
-How changes are made in terraform code.
-- pull request process / approval
-- Sequence of deployment sandbox Regression testing in sandbox
-- Sequence of deployment staging (alert other devs) 
-- Sequence of deployment in Production (communication with business owners)
- - Add URL's for Testing Scripts / Smoke Tests
-- Sandbox: Each person can play in a different region (document that region - who is where)
-- Unit testing in Terraform.
+- Changes in terraform are done using GIT mostly following [[https://github.com/nulib/repodev_planning_and_docs/wiki/Git-Practices][Git-Practices]]
+- as a general rule there should be three environments:
+  - stack-p (master)
+  - stack-s (staging)
+  - sandbox (historically named xyzzy)
+- Workflow:
+  - New features should be branched off of staging.  
+  - Developer makes changes and tests in sandbox, if necessary, submits a PR.
+  - A reviewer reviews and merges into staging.  
+  - In staging there is QA with other DEVS and other users.
+  - If the above QA is successful, someone makes a PR and then those changes, once approved, are merged in into master.
+  - After each stage, a 'terraform apply' is executed in the corresponding environment, and stakeholders sign off.
+- Sandbox: Each person can play in a different region 
+  - mbklein us-east-1
+  - jrb us-east-2
+  - Alice T oregon
 
 OLDER DOCS:
-[Migrating between a CloudFormation stack and a Terraform stack](https://github.com/nulib/nulterra/wiki/Migrating-between-a-CloudFormation-stack-and-a-Terraform-stack)
+Migrating between a CloudFormation stack and a Terraform stack [[https://github.com/nulib/nulterra/wiki/Migrating-between-a-CloudFormation-stack-and-a-Terraform-stack]]
