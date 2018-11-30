@@ -11,8 +11,8 @@
   - sandbox (historically named xyzzy)
 - Workflow:
   - New features should be branched off of staging.  
-  - Developer makes changes and tests in sandbox, if necessary, submits a PR.
-  - A reviewer reviews and merges into staging.  
+  - Developer makes changes and tests in sandbox, if necessary, then submits a PR.
+  - A reviewer reviews and merges the PR into staging.  
   - In staging there is QA with other DEVS and other users.
   - If the above QA is successful, someone makes a PR and then those changes, once approved, are merged in into master.
   - After each stage, a 'terraform apply' is executed in the corresponding environment, and stakeholders sign off.
