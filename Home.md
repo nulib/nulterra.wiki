@@ -19,7 +19,7 @@
 - Sandbox: Each person can play in a different region 
   - mbklein us-east-1
   - jrb us-east-2
-  - Alice T oregon
+  - Alice T => Oregon & Ireland
 
 OLDER DOCS:
 Migrating between a CloudFormation stack and a Terraform stack [[https://github.com/nulib/nulterra/wiki/Migrating-between-a-CloudFormation-stack-and-a-Terraform-stack]]
