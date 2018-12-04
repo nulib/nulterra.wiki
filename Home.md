@@ -20,6 +20,7 @@
   - mbklein us-east-1
   - jrb us-east-2
   - Alice T => Oregon & Ireland
+  - d-venckus: Canada (Central)
 
 OLDER DOCS:
 Migrating between a CloudFormation stack and a Terraform stack [[https://github.com/nulib/nulterra/wiki/Migrating-between-a-CloudFormation-stack-and-a-Terraform-stack]]
